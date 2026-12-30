@@ -49,3 +49,15 @@ legend{
 	margin-top: 10px;  
 	margin-bottom: 10px; 
 }
+.script-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto; /* Evita romper el layout si el script trae algo rígido */
+}
+
+.script-wrap > iframe,
+.script-wrap > img,
+.script-wrap > video {
+  max-width: 100%;
+  height: auto;
+}
